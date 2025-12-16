@@ -1,0 +1,10 @@
+date,amount,category,mode
+2025-01-01,15000.00,Deposit,Transfer
+2025-01-05,-2500.00,Rent,Auto-Pay
+2025-01-10,-550.00,Groceries,Card
+2025-01-15,50000.00,Salary,Transfer
+2025-01-20,-150.00,Entertainment,Card
+2025-01-25,-10000.00,Investment,Transfer
+2025-02-01,-3000.00,Rent,Auto-Pay
+2025-02-05,100.00,Interest,Deposit
+2025-02-10,-450.00,Groceries,Card
